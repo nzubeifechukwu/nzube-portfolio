@@ -24,12 +24,12 @@ Check out [my GitHub profile](https://github.com/nzubeifechukwu) for more projec
 
 ## Certifications
 
-- **[Data Analyst Associate](https://www.datacamp.com/certificate/DAA0013696647484)**, issued by **DataCamp**
+- **[Data Analyst](https://www.datacamp.com/certificate/DA0020337432021)**, issued by **DataCamp**
 - **[Applied Data Science Lab](https://www.credly.com/badges/6aee2256-410d-4dae-96ae-033e8d86e8b5)**, issued by **WorldQuant University**
 
 ## Education
 
-- **[Bachelor of Engineering (Electrical Engineering)](https://drive.google.com/file/d/1YfjCOs-h3sMonnHlKGx4x6VUxzVANrJ6/view?usp=sharing)**, issued by the **University of Nigeria, Nsukka**
+- **[Bachelor of Engineering (Electrical Engineering)](https://drive.google.com/file/d/1JVTI-KagxQMqVVsW6wpWP2_wFJM6hJvX/view?usp=sharing)**, issued by the **University of Nigeria, Nsukka**
 
 ## Skills
 
